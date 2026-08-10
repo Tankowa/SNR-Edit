@@ -1,0 +1,26 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.vscode/
+.idea/
+.venv/
+
+# Downloaded models and third-party repositories
+checkpoints/
+third_party/
+sam2-main/
+CLIP-main/
+CLIP-main.zip
+*.ckpt
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# Datasets, caches, and generated results
+PIE_Bench*/
+outputs/
+outputs_*/
+evaluation_results*/
+*.npy
+.cache/
